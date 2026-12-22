@@ -1,0 +1,98 @@
+<!doctype html><html lang=ru data-theme=light><meta charset=utf-8><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name=viewport content="width=device-width,initial-scale=1"><title>Чернышевская · Ставки 2027</title><style>:root{color-scheme:light;
+  --color-fg:#3F4826; --color-fg-muted:#6F7656; --color-bg:#FDF6F0; --color-panel:#FFFFFF; --color-border-line:#E6DDD3;
+  --color-ok:#5C6937; --color-warn:#C8641E; --color-bad:#C0392B;
+  --font-anthropic-sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif; --font-anthropic-serif:"PT Serif",Georgia,serif;
+  --cds-gap-xs:6px; --cds-gap-sm:10px; --cds-gap-md:16px; --cds-gap-lg:28px; --cds-pad-xs:4px; --cds-pad-sm:8px; --cds-pad-lg:20px;
+  --cds-radius:12px; --cds-font-size-caption:12.5px; --cds-font-size-body:14px; --cds-font-size-heading:17px; --cds-font-size-title:30px;
+  --cds-font-weight-medium:600; --cds-text-secondary:#6F7656; --cds-surface-popover:#FFFFFF; --cds-border:#E6DDD3;
+  --cds-shadow-popover:0 6px 20px rgba(63,72,38,.15); --cds-chart-axis:#CFC7BC; --cds-chart-grid:#EFE7DE; --cds-chart-reference:#6F7656; --cds-dur-slow:.3s}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --color-fg:#EDE6DC; --color-fg-muted:#B9B6A6; --color-bg:#1C2016; --color-panel:#252A1D; --color-border-line:#3A4130;
+  --cds-text-secondary:#B9B6A6; --cds-surface-popover:#2C3223; --cds-border:#3A4130; --cds-chart-axis:#4A5240; --cds-chart-grid:#2C3223; --cds-chart-reference:#B9B6A6}}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:14px}
+#dash-root{padding:28px 16px 56px}
+.dash-skeleton{color:var(--color-fg-muted)}
+.zv { --zv-std: #A5A09D; --zv-star: #F0803B; --zv-msk: #7C8760; --zv-pill: #FDE6D9; --zv-pill-fg: #CB6D33;
+  display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); max-width: 72rem; margin-inline: auto; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .zv { --zv-std: #8E8985; --zv-star: #F49A60; --zv-msk: #AEB49C; --zv-pill: #4A3426; --zv-pill-fg: #F9C1A0; } }
+:root[data-theme="dark"] .zv { --zv-std: #8E8985; --zv-star: #F49A60; --zv-msk: #AEB49C; --zv-pill: #4A3426; --zv-pill-fg: #F9C1A0; }
+.zv-head { display: grid; gap: var(--cds-gap-xs); }
+.zv-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.zv-lede { margin: 0; color: var(--color-fg-muted); max-width: 62ch; line-height: 1.5; }
+.zv-lede b { color: var(--color-fg); font-weight: 600; }
+.zv-window { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.zv-tiles { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.zv-tile, .zv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.zv-tile { display: grid; gap: var(--cds-gap-xs); align-content: start; }
+.zv-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.zv-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.zv-big.zv-accent { color: var(--zv-star); }
+.zv-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.zv-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+.zv-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.zv-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); line-height: 1.45; }
+.zv-chart { position: relative; min-height: 260px; }
+.zv-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: var(--cds-gap-sm); }
+.zv-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.zv-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.zv-legend i.zv-line { height: 2px; border-radius: 1px; width: 14px; }
+.zv-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 2; }
+.zv-tip .zv-tip-h { color: var(--cds-text-secondary); margin-bottom: 2px; }
+.zv-tip .zv-row { display: flex; align-items: center; gap: 6px; }
+.zv-tip .zv-row i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+.zv-tablewrap { overflow-x: auto; }
+.zv-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: var(--cds-font-size-body); }
+.zv-table th { text-align: right; font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.zv-table th:first-child, .zv-table td:first-child { text-align: left; }
+.zv-table td { text-align: right; padding: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.zv-table tr.zv-rec td { background: var(--zv-pill); }
+.zv-table tr.zv-sel td { font-weight: 600; }
+.zv-table tr.zv-sel td:first-child { box-shadow: inset 3px 0 0 var(--zv-star); }
+.zv-pill { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--zv-pill); color: var(--zv-pill-fg); font-size: var(--cds-font-size-caption); }
+.zv-table tr.zv-rec .zv-pill { background: var(--color-panel); }
+.zv-switch { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); padding: 4px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; width: fit-content; max-width: 100%; }
+.zv-switch button { font: inherit; font-size: var(--cds-font-size-body); border: 0; background: transparent; color: var(--color-fg-muted); padding: 6px 14px; border-radius: 999px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.zv-switch button:hover { color: var(--color-fg); }
+.zv-switch button[aria-pressed="true"] { background: var(--zv-star); color: #fff; }
+.zv-switch button:focus-visible { outline: 2px solid var(--zv-star); outline-offset: 2px; }
+.zv-formula { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.zv-warn { color: var(--color-warn); }
+.zv-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; max-width: 80ch; margin: 0; }
+[data-dash-source-state=empty] { color: transparent; }
+[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+.zv-fail { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 260px; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.zv-fail::before { content: ""; width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
+
+*{box-sizing:border-box}body{margin:0;padding:24px 4%;background:#fdf6f0;color:#3f4826;font:14px/1.5 Onest,system-ui}nav{background:#5c6937;display:flex;flex-wrap:wrap;gap:6px;padding:9px 16px;border-radius:12px}nav a{border:1px solid #ffffff50;border-radius:20px;padding:5px 14px;color:white;text-decoration:none}nav a:hover,nav a.active{background:#f0803b}select,button{font:inherit;color:inherit;cursor:pointer}select{border:1px solid #e6ddd3;border-radius:18px;background:white;padding:7px 12px;max-width:100%}.flex{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}.zv{min-width:0;grid-template-columns:100%}.zv-switch{border-radius:24px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:10px 12px;border-bottom:1px solid #eee6de}th{font-size:12px;color:#6f7656}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white}td button{background:none;border:none;padding:0;text-align:left}td button:hover{text-decoration:underline}tr:hover td,.sel td,.sel td:first-child,td.pick,th.pick{background:#fff1e6}tfoot{font-weight:bold}.neg{color:#b4432c}.pos{color:#527031}small{display:block;font-size:12px}.bar{height:12px;border-radius:4px;background:#a5a09d;margin:6px 0}.zv-card{scroll-margin:12px}.zv-card p{color:#6f7656}input{width:100%;accent-color:#f0803b}svg{width:100%;display:block}details{margin-bottom:20px}summary{cursor:pointer} @media(max-width:600px){body{padding:12px}.zv{gap:14px}.zv-card{padding:12px}.zv-switch button{font-size:12px;padding:6px 8px}.zv-tiles{grid-template-columns:1fr 1fr;gap:8px}.zv-tile{padding:10px;min-width:0}.zv-big{font-size:20px}.zv-title{font-size:25px}td,th{padding:8px 6px}}.zv-head .zv-lede{max-width:90ch}.decisions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:16px;margin-top:16px}.decisions h3{margin:8px 0 0;font-size:16px}.decisions p{margin:8px 0 0}.decisions .recommended{border-top:4px solid #f0803b}#decision{scroll-margin:16px;margin-bottom:28px}#decision h2{margin:0 0 6px;font:normal 26px Georgia,serif}#method{margin-bottom:0}</style>
+<main class=zv id=overview><nav><a href="#overview" class=active>Обзор</a><a href="#rates">Сравнение ставок</a><a href="#team">Преподаватели</a><a href="#method">Методика</a><a href="#decision">Управленческое решение</a></nav>
+<header class=zv-head><div class=zv-window>YOGA SPACE　 /　 ЧЕРНЫШЕВСКАЯ　 /　 IV КВАРТАЛ 2026</div><h1 class=zv-title>Ставки преподавателей на 2027 год</h1><p class=zv-lede><b>Почему берём только IV квартал?</b><span data-field="1"></span></p><p class=zv-window><span data-field="2"></span></p><div class=flex><div class=zv-switch id=switcher></div><select id=teacher aria-label="Преподаватель"></select></div><div class=zv-window id=scope></div></header>
+<div class=zv-tiles id=tiles></div><div class=zv-grid><section class=zv-card><h2>Выплаты за период</h2><p id=whom></p><div id=bars></div></section><section class=zv-card><h2>Оплата одного класса</h2><p id=cross></p><div id=chart></div><input type=range min=1 max=25 value=10 id=people aria-label="Размер группы"><div id=example></div></section></div>
+<section class=zv-card id=rates><h2>Сравнение ставок</h2><p id=caption></p><div class=scroll id=comparison></div></section>
+<section class=zv-card id=team><div class=flex><h2>Доходы преподавателей</h2><select id=order aria-label="Сортировка"><option>По изменению в рублях</option><option>По изменению в процентах</option><option>По фамилии</option><option>По числу классов</option></select></div><p><span data-field="3"></span></p><div class=scroll id=matrix></div></section>
+<details id=method class=zv-card><summary>Методика и состав выборки</summary><p><span data-field="4"></span></p><p><span data-field="5"></span></p></details><section id=decision><h2>Управленческое решение на 2027 год</h2><div class=zv-window>Вся команда · 18 преподавателей · 1 октября — 22 декабря 2026 года · выводы не зависят от выбранного фильтра</div>
+<div class=decisions><article class=zv-card><div class=zv-big>2 000 + 250 ₽</div><h3>Сохранить для стабильности</h3><p><span data-field="6"></span></p></article>
+<article class=zv-card><div class=zv-big>1 700 + 300 ₽</div><h3>Выбрать для мягкого перехода</h3><p>Студия сэкономит <b data-field="9"></b><span data-field="7"></span></p></article>
+<article class="zv-card recommended"><div class="zv-big zv-accent">1 600 + 300 ₽</div><h3>Рекомендуем для снижения расходов</h3><p>Студия сэкономит <b data-field="10"></b><span data-field="8"></span></p></article></div></section></main>
+<script>
+if(!location.hash.startsWith('#v1-')){document.querySelector('main').textContent='Откройте расчёт на внутреннем портале Yoga Space.';throw Error('Portal data required')}
+const fields=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(location.hash.slice(4)),x=>x.charCodeAt(0))));
+const records=fields[0];for(const [t,ns] of records)if(!/^[а-яёА-ЯЁ -]+$/.test(t)||!ns.every(Number.isInteger))throw Error('Invalid data');
+document.querySelectorAll('[data-field]').forEach(el=>el.textContent=fields[el.dataset.field]);
+const D=records.flatMap(([t,ns])=>ns.map(n=>[t,n])), $=id=>document.getElementById(id), F=n=>n.toLocaleString('ru-RU'), money=n=>F(n)+' ₽', sign=n=>(n>0?'+':'')+F(n), pct=(n,a)=>(n>0?'+':'')+(100*n/a).toFixed(2).replace('.',',')+'%', rates=[[2000,250],[1700,300],[1600,300]],names=[...new Set(D.map(r=>r[0]))].sort((a,b)=>a.localeCompare(b,'ru')),label=i=>rates[i].join(' + '),pay=(n,i)=>rates[i][0]+Math.max(n-5,0)*rates[i][1],sum=a=>a.reduce((x,y)=>x+y,0),stats=t=>{let a=D.filter(r=>!t||r[0]==t).map(r=>r[1]);return {t:t||'Вся команда',n:a.length,v:sum(a),w:rates.map((_,i)=>sum(a.map(n=>pay(n,i))))}},all=stats(''),rows=names.map(stats);let k=1;
+$('teacher').innerHTML='<option value="">Вся команда · 18 преподавателей</option>'+names.map(t=>'<option>'+t+'</option>').join('');
+function group(){let n=+$('people').value;$('example').innerHTML='<b>'+n+' чел.　'+money(pay(n,0))+' → '+money(pay(n,k))+'</b>　'+sign(pay(n,k)-pay(n,0))+' ₽';let X=n=>37+(n-1)*15,Y=v=>166-v/50;
+$('chart').innerHTML='<svg viewBox="0 0 412 191">'+[2000,4000,6000].map(v=>'<text x="0" y="'+(Y(v)+4)+'" font-size="11" fill="#6f7656">'+v+'</text><path stroke="#eee6de" d="M37 '+Y(v)+'H400"/>').join('')+[0,k].map((i,j)=>'<polyline fill="none" stroke="'+(j?'#f0803b':'#a5a09d')+'" stroke-width="3" points="'+Array.from({length:25},(_,l)=>X(l+1)+','+Y(pay(l+1,i))).join(' ')+'"/>').join('')+'<path stroke="#5c6937" stroke-dasharray="3 3" d="M'+X(n)+' 8V166"/><circle fill="#f0803b" r="5" cx="'+X(n)+'" cy="'+Y(pay(n,k))+'"/>'+[1,5,10,15,20,25].map(l=>'<text font-size="12" text-anchor="middle" fill="#6f7656" x="'+X(l)+'" y="183">'+l+'</text>').join('')+'</svg>'}
+function draw(){let r=stats($('teacher').value),w=r.w,a=w[0],save=a-w[k],subset=rows.filter(x=>!$('teacher').value||x.t==r.t);
+$('switcher').innerHTML=rates.map((_,i)=>'<button aria-pressed="'+(k==i)+'" onclick="k='+i+';draw()">'+(i?'':'Текущая · ')+label(i)+'</button>').join('');
+$('scope').textContent=r.t+' · '+r.n+' классов · '+F(r.v)+' посещений · '+(r.v/r.n).toFixed(2).replace('.',',')+' чел. на занятии';
+$('tiles').innerHTML=[['Выплаты за период',money(w[k]),'Сейчас '+money(a)],[save<0?'Рост расходов студии':'Экономия студии',money(Math.abs(save)),pct(Math.abs(save),a).replace('+','')+' от текущих выплат'],['В среднем за класс',money(Math.round(w[k]/r.n)),sign(Math.round(-save/r.n))+' ₽ к текущей ставке'],['Доход вырастет',subset.filter(x=>x.w[k]>x.w[0]).length+' из '+subset.length,'Снижение у '+subset.filter(x=>x.w[k]<x.w[0]).length+' · без изменений у '+subset.filter(x=>x.w[k]==x.w[0]).length]].map(([l,v,s],i)=>'<div class=zv-tile><div class=zv-tile-label>'+l+'</div><div class="zv-big '+(i==1?'zv-accent':'')+'">'+v+'</div><div class=zv-sub>'+s+'</div></div>').join('');
+$('whom').textContent=r.t+' · выбранная ставка выделена оранжевым';
+$('bars').innerHTML=w.map((v,i)=>'<div class=flex><span>'+label(i)+'</span><b>'+money(v)+'</b></div><div class=bar style="margin-bottom:22px;width:'+100*v/Math.max(...w)+'%;background:'+(i==k?'#f0803b':i?'#7c8760':'#a5a09d')+'"></div>').join('');
+$('cross').textContent=k?'Серая линия — текущая ставка. Выплаты равны при '+(k==1?11:13)+' гостях. Дальше выбранная ставка выгоднее преподавателю.':'Текущая ставка · перемещайте ползунок для выбора размера группы.';group();
+$('caption').textContent=r.t+' · положительная экономия означает снижение расходов студии.';
+$('comparison').innerHTML='<table><tr><th>Ставка, ₽</th><th>Выплаты, ₽</th><th>Экономия, ₽</th><th>Экономия, %</th><th>Выше / ниже / без изменений</th></tr>'+w.map((v,i)=>'<tr class="'+(i==k?'sel':'')+'"><td><button onclick="k='+i+';draw()">'+label(i)+'</button></td><td>'+F(v)+'</td><td>'+F(a-v)+'</td><td>'+pct(a-v,a).replace('+','')+'</td><td>'+[1,-1,0].map(j=>subset.filter(x=>Math.sign(x.w[i]-x.w[0])==j).length).join(' / ')+'</td></tr>').join('')+'</table>';
+let delta=x=>x.w[k||1]-x.w[0],sorted=rows.slice().sort((x,y)=>[delta(y)-delta(x),delta(y)/y.w[0]-delta(x)/x.w[0],x.t.localeCompare(y.t,'ru'),y.n-x.n][$('order').selectedIndex]);
+function line(x){return '<tr class="'+(x.t==r.t&&x!=all?'sel':'')+'"><td>'+(x==all?'Итого':'<button onclick="choose('+names.indexOf(x.t)+')">'+x.t+'</button>')+'</td><td>'+x.n+'</td>'+x.w.map((v,i)=>{let diff=v-x.w[0];return '<td class="'+(i==k?'pick':'')+'">'+F(v)+(i?'<small class="'+(diff<0?'neg':'pos')+'">'+sign(diff)+' ₽ · '+pct(diff,x.w[0])+'</small>':'')+'</td>'}).join('')+'</tr>'}
+$('matrix').innerHTML='<table><thead><tr><th>Вся команда</th><th>Классы</th>'+w.map((_,i)=>'<th class="'+(i==k?'pick':'')+'">'+label(i)+' ₽</th>').join('')+'</tr></thead><tbody>'+sorted.map(line).join('')+'</tbody><tfoot>'+line(all)+'</tfoot></table>'}
+function choose(i){$('teacher').value=names[i];draw();scrollTo(0,0)}
+$('order').onchange=$('teacher').onchange=draw;$('people').oninput=group;document.querySelectorAll('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelector('.active').classList.remove('active');a.classList.add('active');if(a.hash=='#method')$('method').open=true;document.querySelector(a.hash).scrollIntoView()});draw()</script></html>
